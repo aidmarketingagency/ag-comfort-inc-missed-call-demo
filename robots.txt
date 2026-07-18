@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://aidmarketingagency.github.io/ag-comfort-inc-missed-call-demo/sitemap.xml
